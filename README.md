@@ -1,4 +1,7 @@
 # bluefruit
+
+![GitHub License](https://img.shields.io/github/license/kreier/bluefruit)
+
 Collection of programs for the Adafruit Circuitplayground Bluefruit with a TFT-Gizmo attached.
 
 ## Mandelbrot
